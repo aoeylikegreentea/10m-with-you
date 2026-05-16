@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Reward</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container fade">
+
+    <h1>รางวัล</h1>
+
+    <div class="reward-box" id="rewardBox">
+      <img src="reward.png" alt="Reward">
+    </div>
+
+    <p>
+      อันนี้ที่สะสมแต้มมา<br>
+      รางวัลของจริงถัดไปต่างหาก
+    </p>
+
+    <button onclick="openReward()">
+      เปิดรางวัล
+    </button>
+
+  </div>
+
+  <script>
+
+    function openReward(){
+
+      document
+      .getElementById("rewardBox")
+      .classList.add("open");
+
+      setTimeout(()=>{
+        window.location.href = "message.html";
+      },2000);
+
+    }
+
+  </script>
+
+</body>
+</html>

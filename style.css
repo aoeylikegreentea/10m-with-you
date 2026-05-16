@@ -1,0 +1,221 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Mali', cursive;
+}
+
+body{
+  background:#EFE6DD;
+  color:#5C4033;
+  min-height:100vh;
+  letter-spacing:.3px;
+}
+
+.container{
+  min-height:100vh;
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.fade{
+  animation:fade .8s;
+}
+
+@keyframes fade{
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+h1{
+  font-size:36px;
+  margin-bottom:16px;
+}
+
+p{
+  line-height:1.8;
+  opacity:.85;
+}
+
+button{
+  margin-top:24px;
+  border:none;
+  /* สีปุ่มน้ำตาล */
+  background:#8E6E53;
+  color:white;
+  padding:14px 28px;
+  border-radius:999px;
+  font-size:16px;
+  cursor: pointer;
+}
+
+.card{
+  width:100%;
+  max-width:340px;
+  /* สีการ์ดสีขาวแบบเดิม */
+  background:white;
+  padding:28px;
+  border-radius:24px;
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+/* --- ส่วนของ GIF ดุ๊กดิ๊กในหน้าเกม --- */
+.gif-container{
+  width:100%;
+  margin-bottom:20px;
+}
+
+#question-gif{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:18px;
+  display:block;
+  animation:fade .5s;
+}
+
+
+input{
+  width:100%;
+  padding:14px;
+  border-radius:14px;
+  /* กรอบสีน้ำตาลอ่อนแบบเดิม */
+  border:2px solid #D7C3A5;
+  margin-top:20px;
+  background: white;
+  color: #5C4033;
+}
+
+.progress{
+  position:fixed;
+  top:20px;
+  right:20px;
+  display:flex;
+  gap:8px;
+  z-index: 998;
+}
+
+.piece{
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  /* หลอดความคืบหน้าปกติ */
+  background:#D7C3A5;
+}
+
+.piece.active{
+  /* หลอดความคืบหน้าเมื่อตอบถูก */
+  background:#8E6E53;
+  box-shadow:0 0 10px #8E6E53;
+}
+
+.reward-box{
+  width:220px;
+  height:220px;
+  overflow:hidden;
+  border-radius:24px;
+  margin:24px 0;
+}
+
+.reward-box img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  filter:blur(10px);
+  transition:.6s;
+}
+
+.reward-box.open img{
+  filter:blur(0);
+}
+
+.photo{
+  width:240px;
+  height:240px;
+  object-fit:cover;
+  border-radius:24px;
+  margin-bottom:24px;
+  box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+.message{
+  margin:24px 0;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+audio{
+  margin-top:24px;
+  width:100%;
+  max-width:320px;
+}
+
+.music-btn{
+  position:fixed;
+  top:20px;
+  right:20px;
+  width:50px;
+  height:50px;
+  border:none;
+  border-radius:50%;
+  /* สีปุ่มเพลงแบบเดิม */
+  background:rgba(92,64,51,.85);
+  color:white;
+  font-size:20px;
+  backdrop-filter:blur(10px);
+  z-index:999;
+  cursor: pointer;
+}
+
+/* --- ส่วนของโพลาลอยด์อนิเมชั่นในหน้าสุดท้าย --- */
+.polaroid-wrapper {
+  margin: 40px auto;
+  perspective: 1000px;
+  text-align: center;
+}
+
+.polaroid {
+  width: 280px;
+  background-color: white;
+  padding: 15px 15px 50px 15px;
+  /* ปรับเงาให้อ่อนลงเพื่อให้เข้ากับหน้าเว็บสีสว่าง */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+  border-radius: 4px;
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(50px) rotateX(20deg);
+  animation: polaroidReveal 1s ease-out 0.5s forwards;
+}
+
+@keyframes polaroidReveal {
+  to {
+    opacity: 1;
+    transform: translateY(0) rotateX(0deg);
+  }
+}
+
+.polaroid img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+}
+
+.polaroid .caption {
+  margin-top: 20px;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  /* สีข้อความโพลาลอยด์ให้เข้ากับธีม */
+  color: #5C4033; 
+  font-size: 20px;
+}

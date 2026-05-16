@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="progress">
+    <div class="piece"></div>
+    <div class="piece"></div>
+    <div class="piece"></div>
+    <div class="piece"></div>
+    <div class="piece"></div>
+  </div>
+
+  <div class="container fade">
+
+    <div class="card">
+
+      <div class="gif-container">
+        <img id="question-gif" src="" alt="gif">
+      </div>
+
+      <h2 id="question"></h2>
+
+      <input
+        type="text"
+        id="answer"
+        placeholder="พิมพ์คำตอบ..."
+      >
+
+      <button onclick="checkAnswer()">
+        Submit
+      </button>
+
+      <p id="status"></p>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
